@@ -1,0 +1,181 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+    padding-bottom: 80px;
+    overflow-anchor: none;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 10px 0 0 0;
+    font-size: 1.1rem;
+}
+#contact {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    text-align: center;
+}
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+}
+#kompetancer {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 720px);
+    height: 100%;
+    grid-template-columns: auto, auto;
+}
+
+.kompetancer-container {
+    display: flex;
+    flex-direction: column;
+    background-color: #ecf0f1;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #3498db;
+    border-radius: 4px;
+}
+aside {
+    background-color: white;
+    margin: 0 0 20px 0;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 720px;
+}
+
+section h2 {
+    color: #2c3e50;
+    margin-top: 0;
+}
+
+#projects {
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 720px);
+    overflow: scroll;
+    height: 480px;
+}
+
+.project {
+    background-color: #ecf0f1;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 4px solid #3498db;
+    border-radius: 4px;
+}
+
+.project h3 {
+    margin: 0 0 10px 0;
+    color: #2c3e50;
+}
+
+.image-container {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+    border-radius: 40px;
+}
+.contact-container {
+    display: flex;
+    flex-direction: column;
+    line-height: 0.1;
+}
+.karakterDropdown .dropdown {
+    margin-top: 12px;
+}
+.dropdown-toggle {
+    display: block;
+    width: 100%;
+    text-align: center;
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 6px 0;
+    font-size: 13px;
+}
+.dropdown-toggle:hover {
+    background: #2980b9;
+}
+.nested-options {
+    display: none;
+    background: #f0f4f8;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-top: 6px;
+    text-align: center;
+}
+.nested-options p {
+    margin: 6px 0;
+}
+.nested-options.show {
+    display: block;
+}
+@media (max-width: 900px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+    }
+
+    aside,
+    #home,
+    #projects,
+    #contact {
+        overflow-y: auto;
+        overflow: scroll;
+
+    }
+
+    #projects {
+        width: 100%;
+    }
+}

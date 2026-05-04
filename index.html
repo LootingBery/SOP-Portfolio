@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Min portfolio</title>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <header>
+        <h1>Benjamin Ryborg</h1>
+        <p>Programmering student.</p>
+    </header>
+
+    <main>
+        <div class="left-column">
+            <section id="home">
+                <h2>Lidt om mig</h2>
+                <p>Jeg hedder Benjamin og er passioneret omkring programmering. Som studerende på SOP arbejder jeg konstant med at forbedre mine færdigheder inden for full-stack udvikling. Jeg elsker at arbejde med forskellige teknologier fra HTML og CSS til Python og SQL og at se ideer blive til reelle projekter!</p>
+            </section>
+
+            <section id="projects">
+                <h2>Mine Projekter</h2>
+                <h3>Alle mine projekter er udviklet i SOP'en og findes på min <a href="https://github.com/LootingBery" target="_blank">GitHub!</a></h3>
+                <div class="project">
+                    <h3><a href="https://github.com/LootingBery/SOP-Portfolio" target="_blank">SOP portfølje</a></h3>
+                    <p>Udviklet i ren HTML, CSS og en lille smule JavaScript.</p>
+                </div>
+                <div class="project">
+                    <h3><a href="https://github.com/LootingBery/KaosTek" target="_blank">KaosTek</a></h3>
+                    <p>Et fiktivt firma som havde brug for en ny database. Projektet er udviklet med SQL og JavaScript.</p>
+                </div>
+                <div class="project">
+                    <h3><a href="https://github.com/LootingBery/JScalculator" target="_blank">JavaScript Calculator</a></h3>
+                    <p>En JavaScript lommeregner, som man kan bruge til at regne basale matematiske operationer.</p>
+                </div>
+                <div class="project">
+                    <h3><a href="https://github.com/LootingBery/todo_system" target="_blank">To-Do liste</a></h3>
+                    <p>Simpel Python to-do system. Lader dig holde styr på dine daglige opgaver!</p>
+                </div>
+            </section>
+
+            <section id="kompetancer">
+                <h2>Mine Kompetancer</h2>
+                <p>Jeg har kompetencer inden for følgende områder:</p>
+                <div class="kompetancer-container">              
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>SQL</li>
+                    <li>Python</li>
+                    <li>C#</li>
+                </ul>
+            </div>
+  
+            </section>
+
+        </div>
+        <div class="right-column">
+            <aside id="about">
+                <h2>Uddannelse</h2>
+                <p>Jeg er en <span id="alder"></span> årig programmerings studerende på Syddansk Erhvervsskole i Odense.</p>
+                <p>Læs mere om mit uddanelseforløb <a href="http://itd.sde.dk/?edu=programming&s_type=EUD" target="_blank">her!</a></p>
+                <img class="image-container" src="215376064.png" alt="LootingBery">
+            </aside>
+            
+            <aside id="karaktere">
+                <div class="karakterDropdown">
+                    <h2>Karaktere</h2>
+                    <p>Mine karaktere fra hovedforløb:</p>
+                    <div class="dropdown">
+                        <button class="dropdown-toggle">1. Hovedforløb - 9.3 snit</button>
+                        <div class="nested-options">
+                            <p>Clientsideprogrammering: 10</p>
+                            <p>Core application: Bestået</p>
+                            <p>Databaseprogrammering: 7</p>
+                            <p>Grundlæggende programmering: 12</p>
+                            <p>Objektorienteret programmering: 10</p>
+                            <p>Programmeringsmetodik: 10</p>
+                            <p>Serverteknologi - Databaseserver - 7</p>
+                        </div>
+                        <button class="dropdown-toggle">2. Hovedforløb - Starter 12/10/2026</button>
+                        <div class="nested-options">
+                            <p>Mit 2. Hovedforløb starter 12/10/2026</p>
+                        </div>
+                        <button class="dropdown-toggle">3. Hovedforløb - Starter 11/01/2027</button>
+                        <div class="nested-options">
+                            <p>Mit 3. Hovedforløb starter 11/01/2027</p>
+                        </div>
+                        <button class="dropdown-toggle">4. Hovedforløb - Starter 02/07/2027</button>
+                        <div class="nested-options">
+                            <p>Mit 4. Hovedforløb starter 02/07/2027</p>
+                        </div>
+                        <button class="dropdown-toggle">5. Hovedforløb - Starter 27/03/2028</button>
+                        <div class="nested-options">
+                            <p>Mit 5. Hovedforløb starter 27/03/2028</p>
+                        </div>
+                        <button class="dropdown-toggle">6. Hovedforløb - Starter 15/10/2029</button>
+                        <div class="nested-options">
+                            <p>Mit 6. Hovedforløb starter 15/10/2029</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            
+            <section id="contact">
+                <h2>Kontakt</h2>
+                <div class="contact-container">
+                    <p>Du er velkommen til at kontakte mig:</p>
+                    <p>Email: ryborg.benjamin@gmail.com</p>
+                    <p>LinkedIn: <a href="https://www.linkedin.com/in/benjamin-ryborg/" target="_blank">Benjamin Ryborg</a></p>
+                </div>
+            </section>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
